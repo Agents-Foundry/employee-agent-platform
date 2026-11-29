@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "owner": "Agents-Foundry",
+  "verifiedAt": "2026-11-29",
+  "repositories": [
+    {
+      "name": "legacy-aief-accountingo",
+      "id": "1219949855",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-agent-sdk",
+      "id": "1219946897",
+      "branch": "main",
+      "kind": "shared"
+    },
+    {
+      "name": "legacy-aief-agent-workspace-web",
+      "id": "1219946644",
+      "branch": "main",
+      "kind": "frontend"
+    },
+    {
+      "name": "legacy-aief-aiops",
+      "id": "1219947982",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-analytico",
+      "id": "1219948565",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-api",
+      "id": "1219946748",
+      "branch": "main",
+      "kind": "backend"
+    },
+    {
+      "name": "legacy-aief-apigen",
+      "id": "1219950578",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-auditai",
+      "id": "1219949905",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-automo",
+      "id": "1219947545",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-backo",
+      "id": "1219947312",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-cloudo",
+      "id": "1219948073",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-company-portal",
+      "id": "1219946694",
+      "branch": "main",
+      "kind": "frontend"
+    },
+    {
+      "name": "legacy-aief-complianceo",
+      "id": "1219950294",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-contento",
+      "id": "1219949392",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-cto-x",
+      "id": "1219948935",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-customer-dashboard",
+      "id": "1219946593",
+      "branch": "main",
+      "kind": "frontend"
+    },
+    {
+      "name": "legacy-aief-cybero",
+      "id": "1219948204",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-dato",
+      "id": "1219947748",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-dbo",
+      "id": "1219948030",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-designo",
+      "id": "1219947593",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-devopsy",
+      "id": "1219947422",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-doco",
+      "id": "1219947693",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-docs",
+      "id": "1219947015",
+      "branch": "main",
+      "kind": "documentation"
+    },
+    {
+      "name": "legacy-aief-emailo",
+      "id": "1219949491",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-engino",
+      "id": "1219949052",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-experience",
+      "id": "1214033188",
+      "branch": "main",
+      "kind": "experience"
+    },
+    {
+      "name": "legacy-aief-feedbacko",
+      "id": "1219949749",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-financialo",
+      "id": "1219949805",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-fronto",
+      "id": "1219947262",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-growo",
+      "id": "1219949225",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-growtho",
+      "id": "1219949263",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-hireo",
+      "id": "1219950193",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-huro",
+      "id": "1219949970",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-infra",
+      "id": "1219947069",
+      "branch": "main",
+      "kind": "infrastructure"
+    },
+    {
+      "name": "legacy-aief-innovo",
+      "id": "1219950690",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-integrationo",
+      "id": "1219950520",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-intelli",
+      "id": "1219947873",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-legalo",
+      "id": "1219950242",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-marketo",
+      "id": "1219949152",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-mlo",
+      "id": "1219947927",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-monitoringo",
+      "id": "1219950398",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-operationalo",
+      "id": "1219950349",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-orchestrator",
+      "id": "1219946801",
+      "branch": "main",
+      "kind": "backend"
+    },
+    {
+      "name": "legacy-aief-org-profile",
+      "id": "1214801671",
+      "branch": "main",
+      "kind": "organization"
+    },
+    {
+      "name": "legacy-aief-performanceo",
+      "id": "1219950447",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-planno",
+      "id": "1219948409",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-producto",
+      "id": "1219948265",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-programo",
+      "id": "1219948456",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-researcho",
+      "id": "1219948806",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-sciento",
+      "id": "1219947812",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-scrumo",
+      "id": "1219948502",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-securo",
+      "id": "1219948134",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-sello",
+      "id": "1219949573",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-seono",
+      "id": "1219949329",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-socialo",
+      "id": "1219949448",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-solvo",
+      "id": "1219948873",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-stacko",
+      "id": "1219947367",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-stratego",
+      "id": "1219948989",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-successo",
+      "id": "1219949692",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-supporto",
+      "id": "1219949629",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-techproducto",
+      "id": "1219948345",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-testo",
+      "id": "1219947489",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-traino",
+      "id": "1219949108",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-types",
+      "id": "1219946851",
+      "branch": "main",
+      "kind": "shared"
+    },
+    {
+      "name": "legacy-aief-ui-kit",
+      "id": "1219946943",
+      "branch": "main",
+      "kind": "shared"
+    },
+    {
+      "name": "legacy-aief-uxres",
+      "id": "1219950628",
+      "branch": "main",
+      "kind": "role"
+    },
+    {
+      "name": "legacy-aief-website",
+      "id": "1219946547",
+      "branch": "main",
+      "kind": "frontend"
+    },
+    {
+      "name": "legacy-aief-writeo",
+      "id": "1219947642",
+      "branch": "main",
+      "kind": "role"
+    }
+  ]
+}
